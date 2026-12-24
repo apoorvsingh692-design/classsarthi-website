@@ -16,7 +16,17 @@
     "officeHours": "Mon-Fri 10:00 AM - 04:30 PM",
     "status": "active",
     "joinedDate": "2018-07-01",
-    "phone": "+91 98110 54321"
+    "phone": "+91 98110 54321",
+    "learningProfile": {
+      "learningStyle": "step_by_step",
+      "targetGrade": "A+",
+      "explanationTone": "strict_coach",
+      "preferredPace": "accelerated",
+      "strengthsAndInterests": "Data structures, algorithms",
+      "painPoints": "Moment of Inertia, rotational torque",
+      "questionnaireCompleted": true,
+      "completedAt": "2026-09-16T20:22:32.314Z"
+    }
   },
   {
     "id": "teacher-phy",
@@ -85,21 +95,21 @@
     "phone": "+91 98110 54333"
   },
   {
-    "id": "teacher-1788570692864",
+    "id": "teacher-1789534920863",
     "name": "Dr. Elena Rostova",
-    "email": "elena.rostova.1788570692862@classsarthi.edu",
-    "username": "elena.rostova.1788570692862",
-    "password": "Teacher@2782",
+    "email": "elena.rostova.1789534920855@classsarthi.edu",
+    "username": "elena.rostova.1789534920855",
+    "password": "Teacher@2195",
     "role": "teacher",
     "gender": "Male",
-    "institutionalId": "BMU-FAC-2782",
+    "institutionalId": "BMU-FAC-2195",
     "department": "Theoretical High Energy Physics",
     "designation": "Assistant Professor",
     "officeLocation": "Academic Block A",
     "officeHours": "Mon/Wed 11:00 AM - 01:00 PM",
-    "phone": "+91 98391 37297",
+    "phone": "+91 98692 98517",
     "status": "active",
-    "joinedDate": "2026-09-05",
+    "joinedDate": "2026-09-16",
     "enrolledSubjectIds": [],
     "teachingSubjectIds": []
   },
